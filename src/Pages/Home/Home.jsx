@@ -1,30 +1,5 @@
-function Navbar(){
-	return(
-		<div className="navbar">
-			<img src="logo" />
-			<a>Roadmaps</a>
-			<a>Comunidade</a>
-			<a>Desenvolvedores</a>
-			<button>
-				<svg></svg>
-				Cadastre-se
-			</button>
-			<button>
-				<svg></svg>
-				Acessar minha conta
-			</button>
-		</div>
-	)
-}
-
-function Footer(){
-	return(
-		<div>
-			<p>@2025 Illusion Society.</p>
-			<p>Todos os direitos reservados.</p>
-		</div>
-	)
-}
+import Navbar from "../../Components/Navbar";
+import Footer from "../../Components/Footer";
 
 function Home() {
 	return (
