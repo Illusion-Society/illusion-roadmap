@@ -1,0 +1,151 @@
+/* navbar.css */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0a0a0a;
+    padding: 15px 40px;
+    border-bottom: 2px solid #8a2be2;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+}
+
+.title-name {
+    font-size: 1.8rem;
+    font-weight: 900;
+    color: #ffffff;
+    margin-bottom: 3px;
+    letter-spacing: -0.5px;
+}
+
+.tagline {
+    font-style: italic;
+    color: #b0b0b0;
+    font-size: 0.9rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #e0e0e0;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    position: relative;
+    padding: 5px 0;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #8a2be2, #6a00ff);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.hero-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: linear-gradient(45deg, #6a00ff, #8a2be2);
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(106, 0, 255, 0.4);
+}
+
+.hero-button:hover {
+    background: linear-gradient(45deg, #5a00e0, #7a20d2);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(106, 0, 255, 0.6);
+}
+
+.login-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: transparent;
+    border: 2px solid #8a2be2;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 10px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.login-button:hover {
+    background: rgba(138, 43, 226, 0.1);
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(106, 0, 255, 0.3);
+}
+
+/* Responsividade */
+@media (max-width: 1024px) {
+    .navbar {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .logo {
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .nav-links {
+        margin: 20px 0;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-actions {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .hero-button,
+    .login-button {
+        padding: 8px 15px;
+        font-size: 0.9rem;
+    }
+
+    .title-name {
+        font-size: 1.5rem;
+    }
+}

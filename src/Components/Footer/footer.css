@@ -1,0 +1,10 @@
+/* Copyright */
+.copyright {
+    text-align: center;
+    padding: 2rem;
+    color: #666;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    border-top: 1px solid #222;
+    margin-top: 3rem;
+}
